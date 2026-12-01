@@ -1,0 +1,2298 @@
+{
+  "generated_at": "2026-12-01T16:23:39Z",
+  "scout": {
+    "started_at": "2026-12-01T16:13:13Z",
+    "finished_at": "2026-12-01T16:23:39Z",
+    "candidates_seen": 47,
+    "mode": "CoinGecko Demo API (keyless, throttled)",
+    "sources": [
+      "CoinGecko new pools",
+      "CoinGecko new pools",
+      "CoinGecko trending pools"
+    ],
+    "entries": [
+      {
+        "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+        "name": "OFFICIAL TRUMP",
+        "symbol": "TRUMP",
+        "price_usd": 1.0460292059817238,
+        "reserve_usd": 4989138.485911802,
+        "fdv_usd": 1041386521.49438,
+        "pool_age_hours": 16377.494844380832,
+        "dex": "meteora",
+        "price_change_24h": 47.927,
+        "score": 89.0,
+        "verdict": "Watch \u2014 constructive",
+        "confidence": 0.93,
+        "vetoes": [],
+        "top_flags": [
+          "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+        ],
+        "memo": {
+          "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "name": "OFFICIAL TRUMP",
+          "symbol": "TRUMP",
+          "price_usd": 1.0460292059817238,
+          "fdv_usd": 1041386521.49438,
+          "market_cap_usd": 306030601.330681,
+          "total_reserve_usd": 4989138.485911802,
+          "pool_count": 7,
+          "main_pool": {
+            "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+            "name": "TRUMP / USDC",
+            "dex": "meteora",
+            "reserve_usd": 4348896.4777,
+            "age_hours": 16377.494844390832,
+            "price_change": {
+              "m5": 1.449,
+              "m15": -0.69,
+              "m30": 4.397,
+              "h1": 21.66,
+              "h6": 34.238,
+              "h24": 47.927
+            },
+            "volume_usd": {
+              "m5": 129022.740206502,
+              "m15": 496528.786168349,
+              "m30": 1103208.56859007,
+              "h1": 1996058.13636439,
+              "h6": 3653068.18491119,
+              "h24": 6350525.20092197
+            },
+            "transactions": {
+              "m5": {
+                "buys": 111,
+                "sells": 114,
+                "buyers": 20,
+                "sellers": 39
+              },
+              "m15": {
+                "buys": 456,
+                "sells": 413,
+                "buyers": 79,
+                "sellers": 85
+              },
+              "m30": {
+                "buys": 1461,
+                "sells": 1286,
+                "buyers": 350,
+                "sellers": 352
+              },
+              "h1": {
+                "buys": 2699,
+                "sells": 2247,
+                "buyers": 521,
+                "sellers": 539
+              },
+              "h6": {
+                "buys": 4951,
+                "sells": 4424,
+                "buyers": 602,
+                "sellers": 625
+              },
+              "h24": {
+                "buys": 8817,
+                "sells": 8661,
+                "buyers": 776,
+                "sellers": 880
+              }
+            },
+            "locked_liquidity_pct": null,
+            "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
+            "fetched_at": "2026-12-01T16:18:59Z"
+          },
+          "score": 89.0,
+          "verdict": "Watch \u2014 constructive",
+          "confidence": 0.93,
+          "vetoes": [],
+          "flags": [
+            "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+          ],
+          "notes": [
+            "Holder concentration unavailable on this RPC (HTTP 429); distribution scored from activity breadth."
+          ],
+          "subscores": [
+            {
+              "name": "Liquidity health",
+              "weight": 25,
+              "score": 100.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Total liquidity reserve",
+                  "detail": "$4.99M across 7 pool(s)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "24h turnover",
+                  "detail": "1.27x reserve (vol $6.35M)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Jupiter routable liquidity",
+                  "detail": "$13.75M",
+                  "source": "Jupiter price API"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Momentum quality",
+              "weight": 20,
+              "score": 91.4,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price change",
+                  "detail": "1h +21.7% \u00b7 6h +34.2% \u00b7 24h +47.9%",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Trend coherence",
+                  "detail": "1h/6h/24h all positive",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Buy/sell balance (24h)",
+                  "detail": "8817 buys / 8661 sells (50% buys)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Unique traders (24h)",
+                  "detail": "776 buyers / 880 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Authority & supply safety",
+              "weight": 25,
+              "score": 85.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Mint authority",
+                  "detail": "renounced (supply cannot be inflated)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Freeze authority",
+                  "detail": "none (holders cannot be frozen)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token program",
+                  "detail": "spl-token",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "FDV / market cap",
+                  "detail": "$1041.39M / $306.03M",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Supply cross-check",
+                  "detail": "CoinGecko supply matches on-chain supply",
+                  "source": "CoinGecko API + Solana RPC"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Distribution breadth",
+              "weight": 15,
+              "score": 64.2,
+              "partial": true,
+              "reasons": [
+                {
+                  "label": "Unique buyers (24h, proxy)",
+                  "detail": "776 buyers / 880 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+              ]
+            },
+            {
+              "name": "Market context & price integrity",
+              "weight": 15,
+              "score": 99.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price cross-check (Jupiter vs CoinGecko)",
+                  "detail": "deviation 0.28% (Jupiter $1.049)",
+                  "source": "Jupiter price API"
+                },
+                {
+                  "label": "Trending",
+                  "detail": "in CoinGecko trending searches",
+                  "source": "CoinGecko API"
+                },
+                {
+                  "label": "Main pool age",
+                  "detail": "682.4d",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": []
+            }
+          ],
+          "mint_check": {
+            "ok": true,
+            "program": "spl-token",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "decimals": 6,
+            "supply_ui": 999998725.995548,
+            "extensions": [],
+            "error": ""
+          },
+          "holder_check": {
+            "ok": false,
+            "method": "unavailable",
+            "top1_pct": null,
+            "top10_pct": null,
+            "amm_share_pct": null,
+            "error": "HTTP 429"
+          },
+          "jupiter": {
+            "ok": true,
+            "price_usd": 1.0489703590813981,
+            "liquidity_usd": 13754867.50119569,
+            "change_24h_pct": 48.92295133598793,
+            "error": ""
+          },
+          "categories": [
+            "Solana Ecosystem",
+            "Meme",
+            "Solana Meme",
+            "PolitiFi",
+            "Made in USA",
+            "Trump-Affiliated"
+          ],
+          "category_change_24h": null,
+          "trending": true,
+          "links": {
+            "geckoterminal": "https://www.geckoterminal.com/solana/tokens/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+            "solscan": "https://solscan.io/token/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+            "jupiter": "https://jup.ag/swap/SOL-6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+            "coingecko": "https://www.coingecko.com/en/coins/official-trump",
+            "pool": "https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9"
+          },
+          "assembled_at": "2026-12-01T16:18:30Z",
+          "attribution": "Data by CoinGecko API",
+          "main_pool_age_hours": 16377.494844390832,
+          "main_pool_dex": "meteora",
+          "fetched_at": "2026-12-01T16:18:30Z"
+        }
+      },
+      {
+        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "name": "STONK",
+        "symbol": "STONK",
+        "price_usd": 0.03950074688169212,
+        "reserve_usd": 2352334.3709665975,
+        "fdv_usd": 30288476.7184982,
+        "pool_age_hours": 2669.533177749167,
+        "dex": "meteora",
+        "price_change_24h": 25.851,
+        "score": 87.5,
+        "verdict": "Watch \u2014 constructive",
+        "confidence": 0.93,
+        "vetoes": [],
+        "top_flags": [
+          "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+        ],
+        "memo": {
+          "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+          "name": "STONK",
+          "symbol": "STONK",
+          "price_usd": 0.03950074688169212,
+          "fdv_usd": 30288476.7184982,
+          "market_cap_usd": 30295349.3556438,
+          "total_reserve_usd": 2352334.3709665975,
+          "pool_count": 15,
+          "main_pool": {
+            "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+            "name": "STONK / SOL",
+            "dex": "meteora",
+            "reserve_usd": 1021020.1621,
+            "age_hours": 2669.533177758889,
+            "price_change": {
+              "m5": 0.462,
+              "m15": 0.484,
+              "m30": 0.539,
+              "h1": 3.377,
+              "h6": 13.506,
+              "h24": 25.851
+            },
+            "volume_usd": {
+              "m5": 369.1135001609,
+              "m15": 28725.3719229911,
+              "m30": 195486.875364684,
+              "h1": 678071.074432324,
+              "h6": 1610470.64078789,
+              "h24": 2712672.87991593
+            },
+            "transactions": {
+              "m5": {
+                "buys": 14,
+                "sells": 5,
+                "buyers": 12,
+                "sellers": 5
+              },
+              "m15": {
+                "buys": 162,
+                "sells": 177,
+                "buyers": 129,
+                "sellers": 145
+              },
+              "m30": {
+                "buys": 1372,
+                "sells": 1247,
+                "buyers": 757,
+                "sellers": 746
+              },
+              "h1": {
+                "buys": 4530,
+                "sells": 4922,
+                "buyers": 1801,
+                "sellers": 1919
+              },
+              "h6": {
+                "buys": 7770,
+                "sells": 9048,
+                "buyers": 2784,
+                "sellers": 2912
+              },
+              "h24": {
+                "buys": 13842,
+                "sells": 14958,
+                "buyers": 4591,
+                "sellers": 4347
+              }
+            },
+            "locked_liquidity_pct": null,
+            "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
+            "fetched_at": "2026-12-01T16:21:34Z"
+          },
+          "score": 87.5,
+          "verdict": "Watch \u2014 constructive",
+          "confidence": 0.93,
+          "vetoes": [],
+          "flags": [
+            "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+          ],
+          "notes": [
+            "Holder concentration unavailable on this RPC (HTTP 429); distribution scored from activity breadth."
+          ],
+          "subscores": [
+            {
+              "name": "Liquidity health",
+              "weight": 25,
+              "score": 100.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Total liquidity reserve",
+                  "detail": "$2.35M across 15 pool(s)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "24h turnover",
+                  "detail": "1.15x reserve (vol $2.71M)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Jupiter routable liquidity",
+                  "detail": "$1.73M",
+                  "source": "Jupiter price API"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Momentum quality",
+              "weight": 20,
+              "score": 85.6,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price change",
+                  "detail": "1h +3.4% \u00b7 6h +13.5% \u00b7 24h +25.9%",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Trend coherence",
+                  "detail": "1h/6h/24h all positive",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Buy/sell balance (24h)",
+                  "detail": "13842 buys / 14958 sells (48% buys)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Unique traders (24h)",
+                  "detail": "4591 buyers / 4347 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Authority & supply safety",
+              "weight": 25,
+              "score": 85.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Mint authority",
+                  "detail": "renounced (supply cannot be inflated)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Freeze authority",
+                  "detail": "none (holders cannot be frozen)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token program",
+                  "detail": "spl-token",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "FDV / market cap",
+                  "detail": "$30.29M / $30.30M",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Supply cross-check",
+                  "detail": "CoinGecko supply matches on-chain supply",
+                  "source": "CoinGecko API + Solana RPC"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Distribution breadth",
+              "weight": 15,
+              "score": 65.0,
+              "partial": true,
+              "reasons": [
+                {
+                  "label": "Unique buyers (24h, proxy)",
+                  "detail": "4591 buyers / 4347 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+              ]
+            },
+            {
+              "name": "Market context & price integrity",
+              "weight": 15,
+              "score": 95.9,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price cross-check (Jupiter vs CoinGecko)",
+                  "detail": "deviation 0.04% (Jupiter $0.0395)",
+                  "source": "Jupiter price API"
+                },
+                {
+                  "label": "Main pool age",
+                  "detail": "111.2d",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": []
+            }
+          ],
+          "mint_check": {
+            "ok": true,
+            "program": "spl-token",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "decimals": 9,
+            "supply_ui": 767480487.4459021,
+            "extensions": [],
+            "error": ""
+          },
+          "holder_check": {
+            "ok": false,
+            "method": "unavailable",
+            "top1_pct": null,
+            "top10_pct": null,
+            "amm_share_pct": null,
+            "error": "HTTP 429"
+          },
+          "jupiter": {
+            "ok": true,
+            "price_usd": 0.03951580360966585,
+            "liquidity_usd": 1729667.7646097597,
+            "change_24h_pct": 25.824186030774758,
+            "error": ""
+          },
+          "categories": [
+            "Solana Ecosystem",
+            "Launchpad"
+          ],
+          "category_change_24h": null,
+          "trending": false,
+          "links": {
+            "geckoterminal": "https://www.geckoterminal.com/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+            "solscan": "https://solscan.io/token/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+            "jupiter": "https://jup.ag/swap/SOL-6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+            "coingecko": "https://www.coingecko.com/en/coins/stonk-3",
+            "pool": "https://www.geckoterminal.com/solana/pools/zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX"
+          },
+          "assembled_at": "2026-12-01T16:21:05Z",
+          "attribution": "Data by CoinGecko API",
+          "main_pool_age_hours": 2669.533177758889,
+          "main_pool_dex": "meteora",
+          "fetched_at": "2026-12-01T16:21:05Z"
+        }
+      },
+      {
+        "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+        "name": "USELESS COIN",
+        "symbol": "USELESS",
+        "price_usd": 0.09488202302684985,
+        "reserve_usd": 2363190.369040825,
+        "fdv_usd": 94794500.5340976,
+        "pool_age_hours": 5152.340399994167,
+        "dex": "raydium",
+        "price_change_24h": 19.259,
+        "score": 86.6,
+        "verdict": "Watch \u2014 constructive",
+        "confidence": 0.93,
+        "vetoes": [],
+        "top_flags": [
+          "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+        ],
+        "memo": {
+          "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+          "name": "USELESS COIN",
+          "symbol": "USELESS",
+          "price_usd": 0.09488202302684985,
+          "fdv_usd": 94794500.5340976,
+          "market_cap_usd": 94876364.4546582,
+          "total_reserve_usd": 2363190.369040825,
+          "pool_count": 8,
+          "main_pool": {
+            "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+            "name": "USELESS / SOL",
+            "dex": "raydium",
+            "reserve_usd": 2719181.6366,
+            "age_hours": 5152.340399998333,
+            "price_change": {
+              "m5": -0.342,
+              "m15": -0.006,
+              "m30": -0.22,
+              "h1": 1.336,
+              "h6": 9.079,
+              "h24": 19.259
+            },
+            "volume_usd": {
+              "m5": 4987.0334480722,
+              "m15": 22584.6592216259,
+              "m30": 52623.4396581588,
+              "h1": 135119.733702583,
+              "h6": 671964.926351069,
+              "h24": 1500753.56208274
+            },
+            "transactions": {
+              "m5": {
+                "buys": 5,
+                "sells": 39,
+                "buyers": 3,
+                "sellers": 17
+              },
+              "m15": {
+                "buys": 56,
+                "sells": 111,
+                "buyers": 18,
+                "sellers": 44
+              },
+              "m30": {
+                "buys": 201,
+                "sells": 239,
+                "buyers": 64,
+                "sellers": 95
+              },
+              "h1": {
+                "buys": 840,
+                "sells": 916,
+                "buyers": 338,
+                "sellers": 408
+              },
+              "h6": {
+                "buys": 2744,
+                "sells": 2806,
+                "buyers": 822,
+                "sellers": 867
+              },
+              "h24": {
+                "buys": 5066,
+                "sells": 5016,
+                "buyers": 974,
+                "sellers": 1049
+              }
+            },
+            "locked_liquidity_pct": 98.4299999999761,
+            "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
+            "fetched_at": "2026-12-01T16:20:17Z"
+          },
+          "score": 86.6,
+          "verdict": "Watch \u2014 constructive",
+          "confidence": 0.93,
+          "vetoes": [],
+          "flags": [
+            "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+          ],
+          "notes": [
+            "Holder concentration unavailable on this RPC (HTTP 429); distribution scored from activity breadth."
+          ],
+          "subscores": [
+            {
+              "name": "Liquidity health",
+              "weight": 25,
+              "score": 100.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Total liquidity reserve",
+                  "detail": "$2.36M across 8 pool(s)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Locked liquidity (main pool)",
+                  "detail": "+98%",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "24h turnover",
+                  "detail": "0.64x reserve (vol $1.50M)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Jupiter routable liquidity",
+                  "detail": "$1.74M",
+                  "source": "Jupiter price API"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Momentum quality",
+              "weight": 20,
+              "score": 83.5,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price change",
+                  "detail": "1h +1.3% \u00b7 6h +9.1% \u00b7 24h +19.3%",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Trend coherence",
+                  "detail": "1h/6h/24h all positive",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Buy/sell balance (24h)",
+                  "detail": "5066 buys / 5016 sells (50% buys)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Unique traders (24h)",
+                  "detail": "974 buyers / 1049 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Authority & supply safety",
+              "weight": 25,
+              "score": 85.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Mint authority",
+                  "detail": "renounced (supply cannot be inflated)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Freeze authority",
+                  "detail": "none (holders cannot be frozen)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token program",
+                  "detail": "spl-token",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "FDV / market cap",
+                  "detail": "$94.79M / $94.88M",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Supply cross-check",
+                  "detail": "CoinGecko supply matches on-chain supply",
+                  "source": "CoinGecko API + Solana RPC"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Distribution breadth",
+              "weight": 15,
+              "score": 64.3,
+              "partial": true,
+              "reasons": [
+                {
+                  "label": "Unique buyers (24h, proxy)",
+                  "detail": "974 buyers / 1049 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+              ]
+            },
+            {
+              "name": "Market context & price integrity",
+              "weight": 15,
+              "score": 93.6,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price cross-check (Jupiter vs CoinGecko)",
+                  "detail": "deviation 0.69% (Jupiter $0.0942)",
+                  "source": "Jupiter price API"
+                },
+                {
+                  "label": "Main pool age",
+                  "detail": "214.7d",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": []
+            }
+          ],
+          "mint_check": {
+            "ok": true,
+            "program": "spl-token",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "decimals": 6,
+            "supply_ui": 999077554.330544,
+            "extensions": [],
+            "error": ""
+          },
+          "holder_check": {
+            "ok": false,
+            "method": "unavailable",
+            "top1_pct": null,
+            "top10_pct": null,
+            "amm_share_pct": null,
+            "error": "HTTP 429"
+          },
+          "jupiter": {
+            "ok": true,
+            "price_usd": 0.09422678304685873,
+            "liquidity_usd": 1741955.7296789077,
+            "change_24h_pct": 18.831107604332693,
+            "error": ""
+          },
+          "categories": [
+            "BNB Chain Ecosystem",
+            "Solana Ecosystem",
+            "Meme",
+            "Solana Meme",
+            "BONK.fun Ecosystem"
+          ],
+          "category_change_24h": null,
+          "trending": false,
+          "links": {
+            "geckoterminal": "https://www.geckoterminal.com/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+            "solscan": "https://solscan.io/token/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+            "jupiter": "https://jup.ag/swap/SOL-Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+            "coingecko": "https://www.coingecko.com/en/coins/useless-3",
+            "pool": "https://www.geckoterminal.com/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp"
+          },
+          "assembled_at": "2026-12-01T16:19:47Z",
+          "attribution": "Data by CoinGecko API",
+          "main_pool_age_hours": 5152.340399998333,
+          "main_pool_dex": "raydium",
+          "fetched_at": "2026-12-01T16:19:47Z"
+        }
+      },
+      {
+        "mint": "5b1g576ZajsKJiwDasAekZEGMoSfPohmb9twQ3Rz7sV2",
+        "name": "Genius Trading Cards",
+        "symbol": "GTC",
+        "price_usd": 1.6488935427115598e-05,
+        "reserve_usd": 30781.0675,
+        "fdv_usd": 16488.9354271156,
+        "pool_age_hours": 0.19095556555555554,
+        "dex": "meteora-damm-v2",
+        "price_change_24h": 12.976,
+        "score": 65.2,
+        "verdict": "Watch \u2014 mixed",
+        "confidence": 0.93,
+        "vetoes": [
+          "Main pool is under 1 hour old \u2014 verdict capped at Watch (mixed) until the market proves itself."
+        ],
+        "top_flags": [
+          "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+          "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.",
+          "Jupiter price deviates 12.5% from CoinGecko \u2014 price may be stale or manipulated."
+        ],
+        "memo": {
+          "mint": "5b1g576ZajsKJiwDasAekZEGMoSfPohmb9twQ3Rz7sV2",
+          "name": "Genius Trading Cards",
+          "symbol": "GTC",
+          "price_usd": 1.6488935427115598e-05,
+          "fdv_usd": 16488.9354271156,
+          "market_cap_usd": null,
+          "total_reserve_usd": 30781.0675,
+          "pool_count": 1,
+          "main_pool": {
+            "address": "H6ZJPbtzKYSmtcKSHNywq6921yZZPBX8daRWcW59f8YC",
+            "name": "GTC / SOL",
+            "dex": "meteora-damm-v2",
+            "reserve_usd": 30781.0675,
+            "age_hours": 0.19095556972222225,
+            "price_change": {
+              "m5": 12.976,
+              "m15": 12.976,
+              "m30": 12.976,
+              "h1": 12.976,
+              "h6": 12.976,
+              "h24": 12.976
+            },
+            "volume_usd": {
+              "m5": 29485.8439188613,
+              "m15": 29485.8439188613,
+              "m30": 29485.8439188613,
+              "h1": 29485.8439188613,
+              "h6": 29485.8439188613,
+              "h24": 29485.8439188613
+            },
+            "transactions": {
+              "m5": {
+                "buys": 155,
+                "sells": 86,
+                "buyers": 127,
+                "sellers": 45
+              },
+              "m15": {
+                "buys": 155,
+                "sells": 86,
+                "buyers": 127,
+                "sellers": 45
+              },
+              "m30": {
+                "buys": 155,
+                "sells": 86,
+                "buyers": 127,
+                "sellers": 45
+              },
+              "h1": {
+                "buys": 155,
+                "sells": 86,
+                "buyers": 127,
+                "sellers": 45
+              },
+              "h6": {
+                "buys": 155,
+                "sells": 86,
+                "buyers": 127,
+                "sellers": 45
+              },
+              "h24": {
+                "buys": 155,
+                "sells": 86,
+                "buyers": 127,
+                "sellers": 45
+              }
+            },
+            "locked_liquidity_pct": null,
+            "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
+            "fetched_at": "2026-12-01T16:13:54Z"
+          },
+          "score": 65.2,
+          "verdict": "Watch \u2014 mixed",
+          "confidence": 0.93,
+          "vetoes": [
+            "Main pool is under 1 hour old \u2014 verdict capped at Watch (mixed) until the market proves itself."
+          ],
+          "flags": [
+            "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+            "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.",
+            "Jupiter price deviates 12.5% from CoinGecko \u2014 price may be stale or manipulated.",
+            "Main pool is under 1 hour old \u2014 unproven market."
+          ],
+          "notes": [
+            "Holder concentration unavailable on this RPC (HTTP 429); distribution scored from activity breadth."
+          ],
+          "subscores": [
+            {
+              "name": "Liquidity health",
+              "weight": 25,
+              "score": 71.4,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Total liquidity reserve",
+                  "detail": "$30,781 across 1 pool(s)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Pool-age discount",
+                  "detail": "main pool is 2m old; reserve counted at 50% weight",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "24h turnover",
+                  "detail": "0.96x reserve (vol $29,486)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Jupiter routable liquidity",
+                  "detail": "$16,461",
+                  "source": "Jupiter price API"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Momentum quality",
+              "weight": 20,
+              "score": 65,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price change",
+                  "detail": "1h +13.0% \u00b7 6h n/a \u00b7 24h n/a",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Buy/sell balance (24h)",
+                  "detail": "155 buys / 86 sells (64% buys)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Unique traders (24h)",
+                  "detail": "127 buyers / 45 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped."
+              ]
+            },
+            {
+              "name": "Authority & supply safety",
+              "weight": 25,
+              "score": 85.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Mint authority",
+                  "detail": "renounced (supply cannot be inflated)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Freeze authority",
+                  "detail": "none (holders cannot be frozen)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token program",
+                  "detail": "token-2022",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token-2022 extensions",
+                  "detail": "metadataPointer, tokenMetadata",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Valuation basis",
+                  "detail": "FDV $16,489 (no circulating market cap reported)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Supply cross-check",
+                  "detail": "CoinGecko supply matches on-chain supply",
+                  "source": "CoinGecko API + Solana RPC"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Distribution breadth",
+              "weight": 15,
+              "score": 45.0,
+              "partial": true,
+              "reasons": [
+                {
+                  "label": "Unique buyers (24h, proxy)",
+                  "detail": "127 buyers / 45 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+              ]
+            },
+            {
+              "name": "Market context & price integrity",
+              "weight": 15,
+              "score": 42.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price cross-check (Jupiter vs CoinGecko)",
+                  "detail": "deviation 12.49% (Jupiter $0.00001854)",
+                  "source": "Jupiter price API"
+                },
+                {
+                  "label": "Cross-check depth",
+                  "detail": "single-pool token: Jupiter routes through the same market",
+                  "source": "TailScout"
+                },
+                {
+                  "label": "Main pool age",
+                  "detail": "2m",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Jupiter price deviates 12.5% from CoinGecko \u2014 price may be stale or manipulated.",
+                "Main pool is under 1 hour old \u2014 unproven market."
+              ]
+            }
+          ],
+          "mint_check": {
+            "ok": true,
+            "program": "token-2022",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "decimals": 6,
+            "supply_ui": 1000000000.0,
+            "extensions": [
+              "metadataPointer",
+              "tokenMetadata"
+            ],
+            "error": ""
+          },
+          "holder_check": {
+            "ok": false,
+            "method": "unavailable",
+            "top1_pct": null,
+            "top10_pct": null,
+            "amm_share_pct": null,
+            "error": "HTTP 429"
+          },
+          "jupiter": {
+            "ok": true,
+            "price_usd": 1.854815379639437e-05,
+            "liquidity_usd": 16460.952056705002,
+            "change_24h_pct": 26.78226172145421,
+            "error": ""
+          },
+          "categories": [],
+          "category_change_24h": null,
+          "trending": false,
+          "links": {
+            "geckoterminal": "https://www.geckoterminal.com/solana/tokens/5b1g576ZajsKJiwDasAekZEGMoSfPohmb9twQ3Rz7sV2",
+            "solscan": "https://solscan.io/token/5b1g576ZajsKJiwDasAekZEGMoSfPohmb9twQ3Rz7sV2",
+            "jupiter": "https://jup.ag/swap/SOL-5b1g576ZajsKJiwDasAekZEGMoSfPohmb9twQ3Rz7sV2",
+            "pool": "https://www.geckoterminal.com/solana/pools/H6ZJPbtzKYSmtcKSHNywq6921yZZPBX8daRWcW59f8YC"
+          },
+          "assembled_at": "2026-12-01T16:13:24Z",
+          "attribution": "Data by CoinGecko API",
+          "main_pool_age_hours": 0.19095556972222225,
+          "main_pool_dex": "meteora-damm-v2",
+          "fetched_at": "2026-12-01T16:13:24Z"
+        }
+      },
+      {
+        "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+        "name": "Winstoncoin",
+        "symbol": "WINSTON",
+        "price_usd": 0.0001054152322908683,
+        "reserve_usd": 17908.63646710758,
+        "fdv_usd": 103936.905549671,
+        "pool_age_hours": 99.14540002555556,
+        "dex": "pumpswap",
+        "price_change_24h": 2354.705,
+        "score": 62.7,
+        "verdict": "Watch \u2014 mixed",
+        "confidence": 0.93,
+        "vetoes": [],
+        "top_flags": [
+          "Volume is >8x liquidity in 24h \u2014 churn/wash-trading pattern.",
+          "Parabolic 24h move (>+300%) \u2014 late-stage pump risk.",
+          "Rollover: 24h up but 1h falling sharply."
+        ],
+        "memo": {
+          "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+          "name": "Winstoncoin",
+          "symbol": "WINSTON",
+          "price_usd": 0.0001054152322908683,
+          "fdv_usd": 103936.905549671,
+          "market_cap_usd": null,
+          "total_reserve_usd": 17908.63646710758,
+          "pool_count": 5,
+          "main_pool": {
+            "address": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
+            "name": "WINSTON / SOL",
+            "dex": "pumpswap",
+            "reserve_usd": 28962.583,
+            "age_hours": 99.14540002972223,
+            "price_change": {
+              "m5": -0.717,
+              "m15": -0.138,
+              "m30": -12.017,
+              "h1": -20.173,
+              "h6": -46.898,
+              "h24": 2354.705
+            },
+            "volume_usd": {
+              "m5": 352.7064773666,
+              "m15": 4274.689819579,
+              "m30": 11533.204207382,
+              "h1": 14759.3097209784,
+              "h6": 98702.9418076069,
+              "h24": 3208491.80751961
+            },
+            "transactions": {
+              "m5": {
+                "buys": 2,
+                "sells": 8,
+                "buyers": 2,
+                "sellers": 7
+              },
+              "m15": {
+                "buys": 41,
+                "sells": 49,
+                "buyers": 36,
+                "sellers": 35
+              },
+              "m30": {
+                "buys": 137,
+                "sells": 118,
+                "buyers": 91,
+                "sellers": 86
+              },
+              "h1": {
+                "buys": 225,
+                "sells": 168,
+                "buyers": 135,
+                "sellers": 123
+              },
+              "h6": {
+                "buys": 1380,
+                "sells": 1191,
+                "buyers": 536,
+                "sellers": 616
+              },
+              "h24": {
+                "buys": 34410,
+                "sells": 29719,
+                "buyers": 7376,
+                "sellers": 6949
+              }
+            },
+            "locked_liquidity_pct": 100.0,
+            "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
+            "fetched_at": "2026-12-01T16:22:52Z"
+          },
+          "score": 62.7,
+          "verdict": "Watch \u2014 mixed",
+          "confidence": 0.93,
+          "vetoes": [],
+          "flags": [
+            "Volume is >8x liquidity in 24h \u2014 churn/wash-trading pattern.",
+            "Parabolic 24h move (>+300%) \u2014 late-stage pump risk.",
+            "Rollover: 24h up but 1h falling sharply.",
+            "CoinGecko supply disagrees with on-chain supply by >1%.",
+            "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+          ],
+          "notes": [
+            "Holder concentration unavailable on this RPC (HTTP 429); distribution scored from activity breadth."
+          ],
+          "subscores": [
+            {
+              "name": "Liquidity health",
+              "weight": 25,
+              "score": 53.9,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Total liquidity reserve",
+                  "detail": "$17,909 across 5 pool(s)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Locked liquidity (main pool)",
+                  "detail": "+100%",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "24h turnover",
+                  "detail": "179.16x reserve (vol $3.21M)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Jupiter routable liquidity",
+                  "detail": "$18,293",
+                  "source": "Jupiter price API"
+                }
+              ],
+              "flags": [
+                "Volume is >8x liquidity in 24h \u2014 churn/wash-trading pattern."
+              ]
+            },
+            {
+              "name": "Momentum quality",
+              "weight": 20,
+              "score": 32,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price change",
+                  "detail": "1h -20.2% \u00b7 6h -46.9% \u00b7 24h +2354.7%",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Buy/sell balance (24h)",
+                  "detail": "34410 buys / 29719 sells (54% buys)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Unique traders (24h)",
+                  "detail": "7376 buyers / 6949 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Parabolic 24h move (>+300%) \u2014 late-stage pump risk.",
+                "Rollover: 24h up but 1h falling sharply."
+              ]
+            },
+            {
+              "name": "Authority & supply safety",
+              "weight": 25,
+              "score": 80.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Mint authority",
+                  "detail": "renounced (supply cannot be inflated)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Freeze authority",
+                  "detail": "none (holders cannot be frozen)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token program",
+                  "detail": "token-2022",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token-2022 extensions",
+                  "detail": "metadataPointer, tokenMetadata",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Valuation basis",
+                  "detail": "FDV $103,937 (no circulating market cap reported)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "CoinGecko supply disagrees with on-chain supply by >1%."
+              ]
+            },
+            {
+              "name": "Distribution breadth",
+              "weight": 15,
+              "score": 65.0,
+              "partial": true,
+              "reasons": [
+                {
+                  "label": "Unique buyers (24h, proxy)",
+                  "detail": "7376 buyers / 6949 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+              ]
+            },
+            {
+              "name": "Market context & price integrity",
+              "weight": 15,
+              "score": 87.3,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price cross-check (Jupiter vs CoinGecko)",
+                  "detail": "deviation 1.34% (Jupiter $0.0001040031)",
+                  "source": "Jupiter price API"
+                },
+                {
+                  "label": "Main pool age",
+                  "detail": "4.1d",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": []
+            }
+          ],
+          "mint_check": {
+            "ok": true,
+            "program": "token-2022",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "decimals": 6,
+            "supply_ui": 967358237.473051,
+            "extensions": [
+              "metadataPointer",
+              "tokenMetadata"
+            ],
+            "error": ""
+          },
+          "holder_check": {
+            "ok": false,
+            "method": "unavailable",
+            "top1_pct": null,
+            "top10_pct": null,
+            "amm_share_pct": null,
+            "error": "HTTP 429"
+          },
+          "jupiter": {
+            "ok": true,
+            "price_usd": 0.00010400316409565427,
+            "liquidity_usd": 18292.6864478858,
+            "change_24h_pct": 2321.3743043333566,
+            "error": ""
+          },
+          "categories": [],
+          "category_change_24h": null,
+          "trending": false,
+          "links": {
+            "geckoterminal": "https://www.geckoterminal.com/solana/tokens/7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+            "solscan": "https://solscan.io/token/7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+            "jupiter": "https://jup.ag/swap/SOL-7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+            "pool": "https://www.geckoterminal.com/solana/pools/ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS"
+          },
+          "assembled_at": "2026-12-01T16:22:22Z",
+          "attribution": "Data by CoinGecko API",
+          "main_pool_age_hours": 99.14540002972223,
+          "main_pool_dex": "pumpswap",
+          "fetched_at": "2026-12-01T16:22:22Z"
+        }
+      },
+      {
+        "mint": "EJTVdvMCw7ssidb846PA7ogJNEyARV9dMrj9Q2BRTj7X",
+        "name": "SI Claudia",
+        "symbol": "SICLA",
+        "price_usd": 2.653164402527877e-05,
+        "reserve_usd": 24624.6984986048,
+        "fdv_usd": 29494.9855972691,
+        "pool_age_hours": 0.19567781750000002,
+        "dex": "meteora-dbc",
+        "price_change_24h": 6.034,
+        "score": 62.6,
+        "verdict": "Watch \u2014 mixed",
+        "confidence": 0.93,
+        "vetoes": [
+          "Main pool is under 1 hour old \u2014 verdict capped at Watch (mixed) until the market proves itself."
+        ],
+        "top_flags": [
+          "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+          "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.",
+          "Jupiter price deviates 10.9% from CoinGecko \u2014 price may be stale or manipulated."
+        ],
+        "memo": {
+          "mint": "EJTVdvMCw7ssidb846PA7ogJNEyARV9dMrj9Q2BRTj7X",
+          "name": "SI Claudia",
+          "symbol": "SICLA",
+          "price_usd": 2.653164402527877e-05,
+          "fdv_usd": 29494.9855972691,
+          "market_cap_usd": null,
+          "total_reserve_usd": 24624.6984986048,
+          "pool_count": 1,
+          "main_pool": {
+            "address": "H92RKyYUHguXNrviUhwrHtPjwpzsh9ebT6VSuGkTsstD",
+            "name": "SICLA / SOL",
+            "dex": "meteora-dbc",
+            "reserve_usd": 25404.7502,
+            "age_hours": 0.19567782777777779,
+            "price_change": {
+              "m5": 6.034,
+              "m15": 6.034,
+              "m30": 6.034,
+              "h1": 6.034,
+              "h6": 6.034,
+              "h24": 6.034
+            },
+            "volume_usd": {
+              "m5": 2544.3749256945,
+              "m15": 2544.3749256945,
+              "m30": 2544.3749256945,
+              "h1": 2544.3749256945,
+              "h6": 2544.3749256945,
+              "h24": 2544.3749256945
+            },
+            "transactions": {
+              "m5": {
+                "buys": 258,
+                "sells": 237,
+                "buyers": 135,
+                "sellers": 113
+              },
+              "m15": {
+                "buys": 258,
+                "sells": 237,
+                "buyers": 135,
+                "sellers": 113
+              },
+              "m30": {
+                "buys": 258,
+                "sells": 237,
+                "buyers": 135,
+                "sellers": 113
+              },
+              "h1": {
+                "buys": 258,
+                "sells": 237,
+                "buyers": 135,
+                "sellers": 113
+              },
+              "h6": {
+                "buys": 258,
+                "sells": 237,
+                "buyers": 135,
+                "sellers": 113
+              },
+              "h24": {
+                "buys": 258,
+                "sells": 237,
+                "buyers": 135,
+                "sellers": 113
+              }
+            },
+            "locked_liquidity_pct": null,
+            "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
+            "fetched_at": "2026-12-01T16:15:12Z"
+          },
+          "score": 62.6,
+          "verdict": "Watch \u2014 mixed",
+          "confidence": 0.93,
+          "vetoes": [
+            "Main pool is under 1 hour old \u2014 verdict capped at Watch (mixed) until the market proves itself."
+          ],
+          "flags": [
+            "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+            "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.",
+            "Jupiter price deviates 10.9% from CoinGecko \u2014 price may be stale or manipulated.",
+            "Main pool is under 1 hour old \u2014 unproven market."
+          ],
+          "notes": [
+            "Holder concentration unavailable on this RPC (network error: Remote end closed connection without response); distribution scored from activity breadth."
+          ],
+          "subscores": [
+            {
+              "name": "Liquidity health",
+              "weight": 25,
+              "score": 59.3,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Total liquidity reserve",
+                  "detail": "$24,625 across 1 pool(s)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Pool-age discount",
+                  "detail": "main pool is 4m old; reserve counted at 50% weight",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "24h turnover",
+                  "detail": "0.10x reserve (vol $2,544)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Jupiter routable liquidity",
+                  "detail": "$863.4288",
+                  "source": "Jupiter price API"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Momentum quality",
+              "weight": 20,
+              "score": 65,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price change",
+                  "detail": "1h +6.0% \u00b7 6h n/a \u00b7 24h n/a",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Buy/sell balance (24h)",
+                  "detail": "258 buys / 237 sells (52% buys)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Unique traders (24h)",
+                  "detail": "135 buyers / 113 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped."
+              ]
+            },
+            {
+              "name": "Authority & supply safety",
+              "weight": 25,
+              "score": 85.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Mint authority",
+                  "detail": "renounced (supply cannot be inflated)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Freeze authority",
+                  "detail": "none (holders cannot be frozen)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token program",
+                  "detail": "token-2022",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token-2022 extensions",
+                  "detail": "metadataPointer, tokenMetadata",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Valuation basis",
+                  "detail": "FDV $29,495 (no circulating market cap reported)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Supply cross-check",
+                  "detail": "CoinGecko supply matches on-chain supply",
+                  "source": "CoinGecko API + Solana RPC"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Distribution breadth",
+              "weight": 15,
+              "score": 45.0,
+              "partial": true,
+              "reasons": [
+                {
+                  "label": "Unique buyers (24h, proxy)",
+                  "detail": "135 buyers / 113 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+              ]
+            },
+            {
+              "name": "Market context & price integrity",
+              "weight": 15,
+              "score": 45.2,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price cross-check (Jupiter vs CoinGecko)",
+                  "detail": "deviation 10.91% (Jupiter $0.00002942)",
+                  "source": "Jupiter price API"
+                },
+                {
+                  "label": "Cross-check depth",
+                  "detail": "single-pool token: Jupiter routes through the same market",
+                  "source": "TailScout"
+                },
+                {
+                  "label": "Main pool age",
+                  "detail": "4m",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Jupiter price deviates 10.9% from CoinGecko \u2014 price may be stale or manipulated.",
+                "Main pool is under 1 hour old \u2014 unproven market."
+              ]
+            }
+          ],
+          "mint_check": {
+            "ok": true,
+            "program": "token-2022",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "decimals": 6,
+            "supply_ui": 1000000000.0,
+            "extensions": [
+              "metadataPointer",
+              "tokenMetadata"
+            ],
+            "error": ""
+          },
+          "holder_check": {
+            "ok": false,
+            "method": "unavailable",
+            "top1_pct": null,
+            "top10_pct": null,
+            "amm_share_pct": null,
+            "error": "network error: Remote end closed connection without response"
+          },
+          "jupiter": {
+            "ok": true,
+            "price_usd": 2.9426680902657183e-05,
+            "liquidity_usd": 863.4287727652269,
+            "change_24h_pct": 17.16472519558018,
+            "error": ""
+          },
+          "categories": [],
+          "category_change_24h": null,
+          "trending": false,
+          "links": {
+            "geckoterminal": "https://www.geckoterminal.com/solana/tokens/EJTVdvMCw7ssidb846PA7ogJNEyARV9dMrj9Q2BRTj7X",
+            "solscan": "https://solscan.io/token/EJTVdvMCw7ssidb846PA7ogJNEyARV9dMrj9Q2BRTj7X",
+            "jupiter": "https://jup.ag/swap/SOL-EJTVdvMCw7ssidb846PA7ogJNEyARV9dMrj9Q2BRTj7X",
+            "pool": "https://www.geckoterminal.com/solana/pools/H92RKyYUHguXNrviUhwrHtPjwpzsh9ebT6VSuGkTsstD"
+          },
+          "assembled_at": "2026-12-01T16:14:42Z",
+          "attribution": "Data by CoinGecko API",
+          "main_pool_age_hours": 0.19567782777777779,
+          "main_pool_dex": "meteora-dbc",
+          "fetched_at": "2026-12-01T16:14:42Z"
+        }
+      },
+      {
+        "mint": "FPWi6Rnt3WJipMCVH5wKAiZZxGKKEUnHkV7ypnv9pump",
+        "name": "UNKNOW - 404",
+        "symbol": "UNKNOW404",
+        "price_usd": 4.333343092242888e-06,
+        "reserve_usd": 3342.0944084539383,
+        "fdv_usd": 8666.6861844858,
+        "pool_age_hours": 0.18928895083333333,
+        "dex": "pump-fun",
+        "price_change_24h": 105.756,
+        "score": 54.6,
+        "verdict": "Watch \u2014 mixed",
+        "confidence": 0.93,
+        "vetoes": [
+          "Main pool is under 1 hour old \u2014 verdict capped at Watch (mixed) until the market proves itself."
+        ],
+        "top_flags": [
+          "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+          "Only 5 unique buyers in 24h \u2014 thin real demand.",
+          "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+        ],
+        "memo": {
+          "mint": "FPWi6Rnt3WJipMCVH5wKAiZZxGKKEUnHkV7ypnv9pump",
+          "name": "UNKNOW - 404",
+          "symbol": "UNKNOW404",
+          "price_usd": 4.333343092242888e-06,
+          "fdv_usd": 8666.6861844858,
+          "market_cap_usd": null,
+          "total_reserve_usd": 3342.0944084539383,
+          "pool_count": 1,
+          "main_pool": {
+            "address": "HmiYxW35rQmuymakMyFwXkCZAXtQPrrckmGe1wazBPaY",
+            "name": "UNKNOW404 / SOL",
+            "dex": "pump-fun",
+            "reserve_usd": 3341.6841,
+            "age_hours": 0.18928895444444446,
+            "price_change": {
+              "m5": 105.756,
+              "m15": 105.756,
+              "m30": 105.756,
+              "h1": 105.756,
+              "h6": 105.756,
+              "h24": 105.756
+            },
+            "volume_usd": {
+              "m5": 288.0406382707,
+              "m15": 288.0406382707,
+              "m30": 288.0406382707,
+              "h1": 288.0406382707,
+              "h6": 288.0406382707,
+              "h24": 288.0406382707
+            },
+            "transactions": {
+              "m5": {
+                "buys": 8,
+                "sells": 4,
+                "buyers": 5,
+                "sellers": 4
+              },
+              "m15": {
+                "buys": 8,
+                "sells": 4,
+                "buyers": 5,
+                "sellers": 4
+              },
+              "m30": {
+                "buys": 8,
+                "sells": 4,
+                "buyers": 5,
+                "sellers": 4
+              },
+              "h1": {
+                "buys": 8,
+                "sells": 4,
+                "buyers": 5,
+                "sellers": 4
+              },
+              "h6": {
+                "buys": 8,
+                "sells": 4,
+                "buyers": 5,
+                "sellers": 4
+              },
+              "h24": {
+                "buys": 8,
+                "sells": 4,
+                "buyers": 5,
+                "sellers": 4
+              }
+            },
+            "locked_liquidity_pct": null,
+            "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
+            "fetched_at": "2026-12-01T16:17:43Z"
+          },
+          "score": 54.6,
+          "verdict": "Watch \u2014 mixed",
+          "confidence": 0.93,
+          "vetoes": [
+            "Main pool is under 1 hour old \u2014 verdict capped at Watch (mixed) until the market proves itself."
+          ],
+          "flags": [
+            "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+            "Only 5 unique buyers in 24h \u2014 thin real demand.",
+            "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.",
+            "Main pool is under 1 hour old \u2014 unproven market."
+          ],
+          "notes": [
+            "Holder concentration unavailable on this RPC (HTTP 429); distribution scored from activity breadth."
+          ],
+          "subscores": [
+            {
+              "name": "Liquidity health",
+              "weight": 25,
+              "score": 27.3,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Total liquidity reserve",
+                  "detail": "$3,342 across 1 pool(s)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Pool-age discount",
+                  "detail": "main pool is 6m old; reserve counted at 50% weight",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "24h turnover",
+                  "detail": "0.09x reserve (vol $288.0406)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Jupiter routable liquidity",
+                  "detail": "$4,551",
+                  "source": "Jupiter price API"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Momentum quality",
+              "weight": 20,
+              "score": 49,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price change",
+                  "detail": "1h +105.8% \u00b7 6h n/a \u00b7 24h n/a",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Buy/sell balance (24h)",
+                  "detail": "8 buys / 4 sells (67% buys)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Unique traders (24h)",
+                  "detail": "5 buyers / 4 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+                "Only 5 unique buyers in 24h \u2014 thin real demand."
+              ]
+            },
+            {
+              "name": "Authority & supply safety",
+              "weight": 25,
+              "score": 85.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Mint authority",
+                  "detail": "renounced (supply cannot be inflated)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Freeze authority",
+                  "detail": "none (holders cannot be frozen)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token program",
+                  "detail": "token-2022",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token-2022 extensions",
+                  "detail": "metadataPointer, tokenMetadata",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Valuation basis",
+                  "detail": "FDV $8,667 (no circulating market cap reported)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Supply cross-check",
+                  "detail": "CoinGecko supply matches on-chain supply",
+                  "source": "CoinGecko API + Solana RPC"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Distribution breadth",
+              "weight": 15,
+              "score": 28.0,
+              "partial": true,
+              "reasons": [
+                {
+                  "label": "Unique buyers (24h, proxy)",
+                  "detail": "5 buyers / 4 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+              ]
+            },
+            {
+              "name": "Market context & price integrity",
+              "weight": 15,
+              "score": 83.4,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price cross-check (Jupiter vs CoinGecko)",
+                  "detail": "deviation 0.17% (Jupiter $0.0000043408)",
+                  "source": "Jupiter price API"
+                },
+                {
+                  "label": "Cross-check depth",
+                  "detail": "single-pool token: Jupiter routes through the same market",
+                  "source": "TailScout"
+                },
+                {
+                  "label": "Main pool age",
+                  "detail": "6m",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Main pool is under 1 hour old \u2014 unproven market."
+              ]
+            }
+          ],
+          "mint_check": {
+            "ok": true,
+            "program": "token-2022",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "decimals": 6,
+            "supply_ui": 2000000000.0,
+            "extensions": [
+              "metadataPointer",
+              "tokenMetadata"
+            ],
+            "error": ""
+          },
+          "holder_check": {
+            "ok": false,
+            "method": "unavailable",
+            "top1_pct": null,
+            "top10_pct": null,
+            "amm_share_pct": null,
+            "error": "HTTP 429"
+          },
+          "jupiter": {
+            "ok": true,
+            "price_usd": 4.340859886141383e-06,
+            "liquidity_usd": 4551.43165116323,
+            "change_24h_pct": 105.80183615938472,
+            "error": ""
+          },
+          "categories": [],
+          "category_change_24h": null,
+          "trending": false,
+          "links": {
+            "geckoterminal": "https://www.geckoterminal.com/solana/tokens/FPWi6Rnt3WJipMCVH5wKAiZZxGKKEUnHkV7ypnv9pump",
+            "solscan": "https://solscan.io/token/FPWi6Rnt3WJipMCVH5wKAiZZxGKKEUnHkV7ypnv9pump",
+            "jupiter": "https://jup.ag/swap/SOL-FPWi6Rnt3WJipMCVH5wKAiZZxGKKEUnHkV7ypnv9pump",
+            "pool": "https://www.geckoterminal.com/solana/pools/HmiYxW35rQmuymakMyFwXkCZAXtQPrrckmGe1wazBPaY"
+          },
+          "assembled_at": "2026-12-01T16:17:12Z",
+          "attribution": "Data by CoinGecko API",
+          "main_pool_age_hours": 0.18928895444444446,
+          "main_pool_dex": "pump-fun",
+          "fetched_at": "2026-12-01T16:17:12Z"
+        }
+      }
+    ],
+    "vetoed": [
+      {
+        "mint": "9L6QHEXk1fHKdzSWhmUyn51n56nrZj3EdH5xBp9r1BpX",
+        "name": "woofmas",
+        "symbol": "woofmas",
+        "price_usd": 2.6789685561921007e-06,
+        "reserve_usd": 1849.911210511828,
+        "fdv_usd": 2678.9685561921,
+        "pool_age_hours": 0.19651118750000002,
+        "dex": "pump-fun",
+        "price_change_24h": -49.397,
+        "score": 44.4,
+        "verdict": "Avoid",
+        "confidence": 0.93,
+        "vetoes": [
+          "Main pool is under 1 hour old \u2014 verdict capped at Watch (mixed) until the market proves itself.",
+          "Liquidity reserve $1,850 is below $2,000 \u2014 effectively untradeable."
+        ],
+        "top_flags": [
+          "Volume is >8x liquidity in 24h \u2014 churn/wash-trading pattern.",
+          "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+          "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+        ],
+        "memo": {
+          "mint": "9L6QHEXk1fHKdzSWhmUyn51n56nrZj3EdH5xBp9r1BpX",
+          "name": "woofmas",
+          "symbol": "woofmas",
+          "price_usd": 2.6789685561921007e-06,
+          "fdv_usd": 2678.9685561921,
+          "market_cap_usd": null,
+          "total_reserve_usd": 1849.911210511828,
+          "pool_count": 1,
+          "main_pool": {
+            "address": "HdAcbzmpYSrsGowZtYQ2SiWvwYNJfRrMGMEHejpSivBJ",
+            "name": "woofmas / SOL",
+            "dex": "pump-fun",
+            "reserve_usd": 2148.2985,
+            "age_hours": 0.19651119083333335,
+            "price_change": {
+              "m5": -49.397,
+              "m15": -49.397,
+              "m30": -49.397,
+              "h1": -49.397,
+              "h6": -49.397,
+              "h24": -49.397
+            },
+            "volume_usd": {
+              "m5": 17750.3512508778,
+              "m15": 17750.3512508778,
+              "m30": 17750.3512508778,
+              "h1": 17750.3512508778,
+              "h6": 17750.3512508778,
+              "h24": 17750.3512508778
+            },
+            "transactions": {
+              "m5": {
+                "buys": 284,
+                "sells": 249,
+                "buyers": 188,
+                "sellers": 181
+              },
+              "m15": {
+                "buys": 284,
+                "sells": 249,
+                "buyers": 188,
+                "sellers": 181
+              },
+              "m30": {
+                "buys": 284,
+                "sells": 249,
+                "buyers": 188,
+                "sellers": 181
+              },
+              "h1": {
+                "buys": 284,
+                "sells": 249,
+                "buyers": 188,
+                "sellers": 181
+              },
+              "h6": {
+                "buys": 284,
+                "sells": 249,
+                "buyers": 188,
+                "sellers": 181
+              },
+              "h24": {
+                "buys": 284,
+                "sells": 249,
+                "buyers": 188,
+                "sellers": 181
+              }
+            },
+            "locked_liquidity_pct": null,
+            "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)",
+            "fetched_at": "2026-12-01T16:16:25Z"
+          },
+          "score": 44.4,
+          "verdict": "Avoid",
+          "confidence": 0.93,
+          "vetoes": [
+            "Main pool is under 1 hour old \u2014 verdict capped at Watch (mixed) until the market proves itself.",
+            "Liquidity reserve $1,850 is below $2,000 \u2014 effectively untradeable."
+          ],
+          "flags": [
+            "Volume is >8x liquidity in 24h \u2014 churn/wash-trading pattern.",
+            "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.",
+            "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.",
+            "Jupiter price deviates 10.9% from CoinGecko \u2014 price may be stale or manipulated.",
+            "Main pool is under 1 hour old \u2014 unproven market."
+          ],
+          "notes": [
+            "Holder concentration unavailable on this RPC (HTTP 429); distribution scored from activity breadth."
+          ],
+          "subscores": [
+            {
+              "name": "Liquidity health",
+              "weight": 25,
+              "score": 10.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Total liquidity reserve",
+                  "detail": "$1,850 across 1 pool(s)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Pool-age discount",
+                  "detail": "main pool is 5m old; reserve counted at 50% weight",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "24h turnover",
+                  "detail": "9.60x reserve (vol $17,750)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Jupiter routable liquidity",
+                  "detail": "$2,446",
+                  "source": "Jupiter price API"
+                }
+              ],
+              "flags": [
+                "Volume is >8x liquidity in 24h \u2014 churn/wash-trading pattern."
+              ]
+            },
+            {
+              "name": "Momentum quality",
+              "weight": 20,
+              "score": 35.3,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price change",
+                  "detail": "1h -49.4% \u00b7 6h n/a \u00b7 24h n/a",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Buy/sell balance (24h)",
+                  "detail": "284 buys / 249 sells (53% buys)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Unique traders (24h)",
+                  "detail": "188 buyers / 181 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped."
+              ]
+            },
+            {
+              "name": "Authority & supply safety",
+              "weight": 25,
+              "score": 85.0,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Mint authority",
+                  "detail": "renounced (supply cannot be inflated)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Freeze authority",
+                  "detail": "none (holders cannot be frozen)",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token program",
+                  "detail": "token-2022",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Token-2022 extensions",
+                  "detail": "metadataPointer, tokenMetadata",
+                  "source": "Solana RPC"
+                },
+                {
+                  "label": "Valuation basis",
+                  "detail": "FDV $2,679 (no circulating market cap reported)",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                },
+                {
+                  "label": "Supply cross-check",
+                  "detail": "CoinGecko supply matches on-chain supply",
+                  "source": "CoinGecko API + Solana RPC"
+                }
+              ],
+              "flags": []
+            },
+            {
+              "name": "Distribution breadth",
+              "weight": 15,
+              "score": 45.0,
+              "partial": true,
+              "reasons": [
+                {
+                  "label": "Unique buyers (24h, proxy)",
+                  "detail": "188 buyers / 181 sellers",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis."
+              ]
+            },
+            {
+              "name": "Market context & price integrity",
+              "weight": 15,
+              "score": 45.3,
+              "partial": false,
+              "reasons": [
+                {
+                  "label": "Price cross-check (Jupiter vs CoinGecko)",
+                  "detail": "deviation 10.85% (Jupiter $0.000002388)",
+                  "source": "Jupiter price API"
+                },
+                {
+                  "label": "Cross-check depth",
+                  "detail": "single-pool token: Jupiter routes through the same market",
+                  "source": "TailScout"
+                },
+                {
+                  "label": "Main pool age",
+                  "detail": "5m",
+                  "source": "GeckoTerminal API (CoinGecko onchain data, keyless fallback)"
+                }
+              ],
+              "flags": [
+                "Jupiter price deviates 10.9% from CoinGecko \u2014 price may be stale or manipulated.",
+                "Main pool is under 1 hour old \u2014 unproven market."
+              ]
+            }
+          ],
+          "mint_check": {
+            "ok": true,
+            "program": "token-2022",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "decimals": 6,
+            "supply_ui": 999999999.999998,
+            "extensions": [
+              "metadataPointer",
+              "tokenMetadata"
+            ],
+            "error": ""
+          },
+          "holder_check": {
+            "ok": false,
+            "method": "unavailable",
+            "top1_pct": null,
+            "top10_pct": null,
+            "amm_share_pct": null,
+            "error": "HTTP 429"
+          },
+          "jupiter": {
+            "ok": true,
+            "price_usd": 2.388235102788057e-06,
+            "liquidity_usd": 2446.252417209306,
+            "change_24h_pct": -57.04817909700625,
+            "error": ""
+          },
+          "categories": [],
+          "category_change_24h": null,
+          "trending": false,
+          "links": {
+            "geckoterminal": "https://www.geckoterminal.com/solana/tokens/9L6QHEXk1fHKdzSWhmUyn51n56nrZj3EdH5xBp9r1BpX",
+            "solscan": "https://solscan.io/token/9L6QHEXk1fHKdzSWhmUyn51n56nrZj3EdH5xBp9r1BpX",
+            "jupiter": "https://jup.ag/swap/SOL-9L6QHEXk1fHKdzSWhmUyn51n56nrZj3EdH5xBp9r1BpX",
+            "pool": "https://www.geckoterminal.com/solana/pools/HdAcbzmpYSrsGowZtYQ2SiWvwYNJfRrMGMEHejpSivBJ"
+          },
+          "assembled_at": "2026-12-01T16:15:55Z",
+          "attribution": "Data by CoinGecko API",
+          "main_pool_age_hours": 0.19651119083333335,
+          "main_pool_dex": "pump-fun",
+          "fetched_at": "2026-12-01T16:15:55Z"
+        }
+      }
+    ],
+    "attribution": "Data by CoinGecko API"
+  },
+  "brief_markdown": "# TailScout Brief \u2014 Solana Long-Tail Scout\n\nRun 2026-12-01T16:13:13Z \u2192 2026-12-01T16:23:39Z UTC \u00b7 47 candidate tokens screened \u00b7 mode: CoinGecko Demo API (keyless, throttled)\n\n## Worth a look\n\n### OFFICIAL TRUMP (TRUMP) \u2014 Watch \u2014 constructive \u00b7 89.0/100\n- Price $1.046 (+47.9% 24h) \u00b7 Liquidity $4.99M \u00b7 FDV $1041.39M\n- Liquidity health: $4.99M across 7 pool(s)\n- Momentum quality: 1h +21.7% \u00b7 6h +34.2% \u00b7 24h +47.9%\n- Authority & supply safety: renounced (supply cannot be inflated)\n- \u26a0\ufe0f Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.\n- Mint: `6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN`\n\n### STONK (STONK) \u2014 Watch \u2014 constructive \u00b7 87.5/100\n- Price $0.0395 (+25.9% 24h) \u00b7 Liquidity $2.35M \u00b7 FDV $30.29M\n- Liquidity health: $2.35M across 15 pool(s)\n- Momentum quality: 1h +3.4% \u00b7 6h +13.5% \u00b7 24h +25.9%\n- Authority & supply safety: renounced (supply cannot be inflated)\n- \u26a0\ufe0f Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.\n- Mint: `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`\n\n### USELESS COIN (USELESS) \u2014 Watch \u2014 constructive \u00b7 86.6/100\n- Price $0.0949 (+19.3% 24h) \u00b7 Liquidity $2.36M \u00b7 FDV $94.79M\n- Liquidity health: $2.36M across 8 pool(s)\n- Momentum quality: 1h +1.3% \u00b7 6h +9.1% \u00b7 24h +19.3%\n- Authority & supply safety: renounced (supply cannot be inflated)\n- \u26a0\ufe0f Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.\n- Mint: `Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk`\n\n### Genius Trading Cards (GTC) \u2014 Watch \u2014 mixed \u00b7 65.2/100\n- Price $0.00001648 (+13.0% 24h) \u00b7 Liquidity $30,781 \u00b7 FDV $16,489\n- Liquidity health: $30,781 across 1 pool(s)\n- Momentum quality: 1h +13.0% \u00b7 6h n/a \u00b7 24h n/a\n- Authority & supply safety: renounced (supply cannot be inflated)\n- \u26a0\ufe0f Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.\n- \u26a0\ufe0f Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.\n- Mint: `5b1g576ZajsKJiwDasAekZEGMoSfPohmb9twQ3Rz7sV2`\n\n### Winstoncoin (WINSTON) \u2014 Watch \u2014 mixed \u00b7 62.7/100\n- Price $0.00010541 (+2354.7% 24h) \u00b7 Liquidity $17,909 \u00b7 FDV $103,937\n- Liquidity health: $17,909 across 5 pool(s)\n- Momentum quality: 1h -20.2% \u00b7 6h -46.9% \u00b7 24h +2354.7%\n- Authority & supply safety: renounced (supply cannot be inflated)\n- \u26a0\ufe0f Volume is >8x liquidity in 24h \u2014 churn/wash-trading pattern.\n- \u26a0\ufe0f Parabolic 24h move (>+300%) \u2014 late-stage pump risk.\n- Mint: `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`\n\n### SI Claudia (SICLA) \u2014 Watch \u2014 mixed \u00b7 62.6/100\n- Price $0.00002653 (+6.0% 24h) \u00b7 Liquidity $24,625 \u00b7 FDV $29,495\n- Liquidity health: $24,625 across 1 pool(s)\n- Momentum quality: 1h +6.0% \u00b7 6h n/a \u00b7 24h n/a\n- Authority & supply safety: renounced (supply cannot be inflated)\n- \u26a0\ufe0f Launch-window momentum: the pool is under 1h old, so price windows repeat the launch move; momentum capped.\n- \u26a0\ufe0f Holder concentration could not be verified on this RPC; distribution scored from trading breadth (capped). Set HELIUS_API_KEY or a full RPC for exact holder analysis.\n- Mint: `EJTVdvMCw7ssidb846PA7ogJNEyARV9dMrj9Q2BRTj7X`\n\n## Screened out (Avoid)\n- **woofmas (woofmas)** 44.4/100 \u2014 Liquidity reserve $1,850 is below $2,000 \u2014 effectively untradeable.\n\n_Data by CoinGecko API \u00b7 TailScout research tooling, not financial advice._\n"
+}
