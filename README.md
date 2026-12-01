@@ -84,6 +84,7 @@ API”).
 | `GET /onchain/networks/solana/pools/{address}` | Main-pool detail: locked-liquidity percentage |
 | `GET /coins/solana/contract/{address}` / `GET /coins/{id}` | Listed-coin record: categories |
 | `GET /coins/categories` | Category 24h momentum context |
+| `GET /coins/markets?category=…` | Same-category comparables + relative strength in memos |
 | `GET /search/trending` | Trending-search context |
 | `GET /search` | Ticker/name → coin resolution for `check` |
 
