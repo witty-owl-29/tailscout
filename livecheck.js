@@ -267,8 +267,14 @@ async function fetchContext(mint, coinId, cgKey) {
       coin = await getJson(`${base}/coins/solana/contract/${mint}`, headers);
     }
     const cats = (coin.categories || []).filter(Boolean);
-    // Prefer a Solana-flavored category for comparables.
-    cats.sort((a, b) => (a.toLowerCase().includes("solana") ? 0 : 1) - (b.toLowerCase().includes("solana") ? 0 : 1));
+    // Prefer a specific Solana category over the generic ecosystem bucket.
+    const catRank = (n) => {
+      const low = n.toLowerCase();
+      if (low.includes("solana") && low !== "solana ecosystem") return 0;
+      if (low.includes("solana")) return 1;
+      return 2;
+    };
+    cats.sort((a, b) => catRank(a) - catRank(b));
     if (cats.length) {
       const rows = await getJson(`${base}/coins/categories`, headers);
       const byName = Object.fromEntries((rows || []).map((c) => [c.name, c]));
