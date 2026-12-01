@@ -34,6 +34,8 @@ evidence-based screening.
 
 ![Due-diligence memo](docs/screenshots/memo.png)
 
+![Live in-browser check](docs/screenshots/live-check.png)
+
 ## Quickstart (60 seconds)
 
 Requirements: **Python 3.10+**. No pip installs — TailScout uses only the
@@ -172,6 +174,8 @@ docs/SCORING.md   full scoring methodology
 
 ## Demo
 
+- **Demo video (63s):** [`docs/tailscout-demo.mp4`](docs/tailscout-demo.mp4) —
+  scout board → memo → live in-browser check → watchlist re-check.
 - **Hosted demo:** <https://witty-owl-29.github.io/tailscout/> — the scout
   board shows a recorded live run; *Check a token* and the watchlist run
   **live in your browser** against CoinGecko onchain data, Solana RPC, and
