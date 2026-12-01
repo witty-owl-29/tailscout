@@ -29,6 +29,7 @@ class Dossier:
     categories: list = field(default_factory=list)     # category names for this coin
     category_change_24h: Optional[float] = None        # best-matching category 24h %
     category_name: str = ""
+    comparables: list = field(default_factory=list)    # same-category top coins (24h %)
     trending: bool = False
     notes: list = field(default_factory=list)          # data gaps, plainly stated
     assembled_at: str = ""
@@ -143,7 +144,13 @@ def assemble_dossier(
             if cats is None:
                 cats, _ = cg.categories()
             by_name = {c.get("name", ""): c for c in cats if isinstance(c, dict)}
-            for name in d.categories:
+            # Prefer a Solana-flavored category for comparables when the
+            # coin sits in several ecosystems.
+            ordered = sorted(
+                d.categories,
+                key=lambda n: (0 if "solana" in n.lower() else 1),
+            )
+            for name in ordered:
                 row = by_name.get(name)
                 if row is not None:
                     try:
@@ -151,6 +158,15 @@ def assemble_dossier(
                     except (TypeError, ValueError):
                         d.category_change_24h = None
                     d.category_name = name
+                    # Same-category comparables: top coins by market cap.
+                    cat_id = row.get("id", "")
+                    if cat_id:
+                        markets, _ = cg.category_markets(cat_id, per_page=10)
+                        self_id = (info.coingecko_coin_id if info else "") or coin.get("id", "")
+                        d.comparables = [
+                            m for m in markets
+                            if m["id"] != self_id and m["market_cap"]
+                        ][:5]
                     break
         trending = trending_cache
         if trending is None:

@@ -92,6 +92,24 @@ class TestVetoSemantics(unittest.TestCase):
         self.assertIsNone(report.total)
         self.assertEqual(report.verdict, "Insufficient data")
 
+    def test_comparables_add_reasons_without_changing_score(self) -> None:
+        spec = self._case("mature-clean")
+        plain = score_dossier(build_dossier(spec))
+        dossier = build_dossier(spec)
+        dossier.comparables = [
+            {"id": "official-trump", "symbol": "TRUMP", "name": "OFFICIAL TRUMP",
+             "market_cap": 319_000_000, "price_change_24h": 51.0},
+            {"id": "dogwifcoin", "symbol": "WIF", "name": "dogwifhat",
+             "market_cap": 139_000_000, "price_change_24h": 1.1},
+        ]
+        dossier.category_name = "Solana Meme"
+        with_comp = score_dossier(dossier)
+        self.assertEqual(plain.total, with_comp.total)
+        context = next(s for s in with_comp.subscores if "context" in s.name)
+        labels = [r.label for r in context.reasons]
+        self.assertIn("Same-category comparables", labels)
+        self.assertIn("Relative strength", labels)
+
 
 if __name__ == "__main__":
     unittest.main()

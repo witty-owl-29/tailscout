@@ -276,6 +276,28 @@ class CoinGeckoClient:
         rows = res.data if (res.ok and isinstance(res.data, list)) else []
         return rows, res
 
+    def category_markets(self, category_id: str, per_page: int = 10) -> tuple[list[dict], FetchResult]:
+        """Top coins in a category by market cap (same-category comparables)."""
+        q = urllib.parse.urlencode({
+            "vs_currency": "usd", "category": category_id,
+            "order": "market_cap_desc", "per_page": per_page,
+            "price_change_percentage": "24h",
+        })
+        res = self._cg(f"/coins/markets?{q}", ttl=900)
+        rows = res.data if (res.ok and isinstance(res.data, list)) else []
+        out = []
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            out.append({
+                "id": row.get("id", ""),
+                "symbol": (row.get("symbol") or "").upper(),
+                "name": row.get("name", ""),
+                "market_cap": _f(row.get("market_cap")),
+                "price_change_24h": _f(row.get("price_change_percentage_24h_in_currency")),
+            })
+        return out, res
+
     def trending_search(self) -> tuple[dict, FetchResult]:
         res = self._cg("/search/trending", ttl=300)
         return (res.data if res.ok and isinstance(res.data, dict) else {}), res

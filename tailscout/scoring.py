@@ -417,6 +417,24 @@ def score_context(d: Dossier) -> SubScore:
         have_signal = True
         score += 4
         s.reasons.append(Reason("Trending", "in CoinGecko trending searches", "CoinGecko API"))
+    if d.comparables:
+        have_signal = True
+        top = d.comparables[:3]
+        s.reasons.append(Reason(
+            "Same-category comparables",
+            " · ".join(f"{c['symbol']} {fmt_pct(c['price_change_24h'])}" for c in top) + " (24h)",
+            f"CoinGecko API categories ({d.category_name})"))
+        changes = sorted(
+            c["price_change_24h"] for c in d.comparables
+            if c["price_change_24h"] is not None
+        )
+        token_chg = d.main_pool.price_change.get("h24") if d.main_pool else None
+        if changes and token_chg is not None:
+            median = changes[len(changes) // 2]
+            s.reasons.append(Reason(
+                "Relative strength",
+                f"{fmt_pct(token_chg)} vs category median {fmt_pct(median)} (24h)",
+                "CoinGecko API categories"))
     age = d.pool_age_hours
     if age is not None:
         have_signal = True

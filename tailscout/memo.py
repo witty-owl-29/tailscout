@@ -110,6 +110,7 @@ def memo_dict(d: Dossier, r: ScoreReport) -> dict:
         },
         "categories": d.categories,
         "category_change_24h": d.category_change_24h,
+        "comparables": d.comparables,
         "trending": d.trending,
         "links": token_links(d),
         "assembled_at": d.assembled_at,
