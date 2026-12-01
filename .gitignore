@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.tailscout-cache.sqlite3
+.tailscout-state.sqlite3
+*.sqlite3-journal
+.DS_Store

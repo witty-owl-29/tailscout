@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailScout — Solana Long-Tail Scout & Due-Diligence Agent</title>
+<meta name="description" content="Autonomous agent that scouts new and trending Solana long-tail tokens with CoinGecko data, verifies them on-chain via Solana RPC, and writes evidence-backed due-diligence memos.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">TS</div>
+    <div>
+      <h1>TailScout</h1>
+      <p class="tagline">Autonomous Solana long-tail scout &amp; due-diligence agent</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span id="modeBadge" class="badge">…</span>
+    <button id="runScoutBtn" class="btn primary">Run scout</button>
+  </div>
+</header>
+
+<div id="snapshotBanner" class="banner hidden">
+  <strong>Snapshot demo.</strong> <span id="snapshotInfo"></span>
+  For live scouting, run TailScout locally (<code>python3 -m tailscout serve</code>) — or use
+  <em>Check a token</em> below, which queries CoinGecko + Solana RPC live from your browser.
+</div>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="scout">Scout board</button>
+  <button class="tab" data-tab="check">Check a token</button>
+  <button class="tab" data-tab="watch">Watchlist</button>
+  <button class="tab" data-tab="how">How it works</button>
+</nav>
+
+<main>
+  <!-- SCOUT -->
+  <section id="tab-scout" class="tabpane">
+    <div id="scoutMeta" class="meta"></div>
+    <div id="scoutGrid" class="grid"></div>
+    <div id="scoutEmpty" class="empty hidden">
+      <p>No scout run yet. Press <strong>Run scout</strong> — TailScout screens new + trending
+      Solana pools on CoinGecko, runs due diligence on the strongest candidates, and ranks them here.</p>
+    </div>
+    <h2 id="vetoedTitle" class="section-title hidden">Screened out — Avoid</h2>
+    <div id="vetoedList" class="vetoed"></div>
+  </section>
+
+  <!-- CHECK -->
+  <section id="tab-check" class="tabpane hidden">
+    <form id="checkForm" class="check-form">
+      <input id="checkInput" type="text" placeholder="Paste a Solana mint address, or a ticker (e.g. BONK)"
+             autocomplete="off" spellcheck="false">
+      <button class="btn primary" type="submit">Run due diligence</button>
+    </form>
+    <p class="hint">TailScout pulls CoinGecko market data, verifies mint/freeze authority and supply
+    on Solana RPC, cross-checks the price on Jupiter, then scores five risk dimensions with cited evidence.</p>
+    <div id="cgKeyRow" class="hidden">
+      <input id="cgKeyInput" type="password" placeholder="CoinGecko API key (optional — uses CoinGecko Pro instead of the keyless fallback)"
+             autocomplete="off" style="width:100%;background:var(--panel);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:10px 14px;font-size:13.5px;margin-bottom:12px;">
+    </div>
+    <div id="checkResult"></div>
+  </section>
+
+  <!-- WATCH -->
+  <section id="tab-watch" class="tabpane hidden">
+    <form id="watchForm" class="check-form">
+      <input id="watchInput" type="text" placeholder="Mint address or ticker to watch" autocomplete="off" spellcheck="false">
+      <button class="btn" type="submit">Add to watchlist</button>
+      <button class="btn primary" type="button" id="watchRunBtn">Re-check all</button>
+    </form>
+    <p class="hint">Watched tokens are re-checked on demand; TailScout alerts on liquidity drains,
+    authority changes, score drops, and verdict changes since the last snapshot.</p>
+    <div id="watchList"></div>
+    <div id="watchResults"></div>
+  </section>
+
+  <!-- HOW -->
+  <section id="tab-how" class="tabpane hidden">
+    <div class="prose">
+      <h2>How TailScout works</h2>
+      <p>Every day, thousands of new tokens launch on Solana. Most are noise; some are traps
+      (live mint authority, one wallet holding 60% of supply, liquidity that vanishes in an hour).
+      TailScout does the first pass of due diligence autonomously, so a human only spends time on
+      candidates that survive evidence-based screening.</p>
+      <h3>Pipeline</h3>
+      <ol>
+        <li><strong>Scout.</strong> CoinGecko onchain endpoints surface new and trending Solana pools.
+        Candidates are normalized (the non-quote side of each pool), deduplicated, and pre-filtered on liquidity.</li>
+        <li><strong>Due diligence.</strong> For each survivor: CoinGecko token/pool data (reserve, volume,
+        multi-window price change, buy/sell balance, FDV vs market cap), Solana RPC checks (mint &amp; freeze
+        authority, token program &amp; extensions, supply, holder concentration with AMM-vault classification),
+        and a Jupiter price cross-check.</li>
+        <li><strong>Score.</strong> Five weighted sub-scores — liquidity health (25), momentum quality (20),
+        authority &amp; supply safety (25), distribution breadth (15), market context &amp; price integrity (15) —
+        with hard vetoes (e.g. live mint authority on a thin market → Avoid). Every number in the memo cites its source.</li>
+        <li><strong>Brief &amp; watch.</strong> Ranked briefs for humans; watchlist snapshots diffed run-over-run
+        to alert on drains and authority changes.</li>
+      </ol>
+      <h3>Honesty rules</h3>
+      <ul>
+        <li>Missing data is stated, never invented; confidence reflects how much of the score is backed by live data.</li>
+        <li>Brand-new pools are discounted: launch-window momentum and liquidity are capped until the market proves itself.</li>
+        <li>TailScout is research tooling, not financial advice. It never trades and never touches funds.</li>
+      </ul>
+      <p class="attribution">Data by CoinGecko API · On-chain verification via Solana RPC · Price cross-check via Jupiter</p>
+    </div>
+  </section>
+</main>
+
+<!-- MEMO MODAL -->
+<div id="memoModal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button id="memoClose" class="modal-close" aria-label="Close">×</button>
+    <div id="memoBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<footer>
+  <span>TailScout — built for the CoinGecko × Superteam “Long Tail” hackathon.</span>
+  <span class="attribution">Data by CoinGecko API</span>
+  <span>Research tooling, not financial advice.</span>
+</footer>
+
+<script src="livecheck.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

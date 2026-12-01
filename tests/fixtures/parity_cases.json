@@ -1,0 +1,553 @@
+[
+  {
+    "name": "mature-clean",
+    "dossier": {
+      "token": {
+        "price_usd": 2.2e-06,
+        "fdv_usd": 194000000,
+        "market_cap_usd": 194000000,
+        "total_reserve_usd": 1390000,
+        "total_supply": 88000000000,
+        "source": "CoinGecko API"
+      },
+      "pools": [
+        {
+          "reserve_usd": 201000,
+          "base_price_usd": 2.2e-06,
+          "age_hours": 5150,
+          "price_change": {
+            "h1": 1.1,
+            "h6": 0.5,
+            "h24": 6.3
+          },
+          "volume_usd": {
+            "h24": 257000
+          },
+          "transactions": {
+            "h24": {
+              "buys": 5160,
+              "sells": 5880,
+              "buyers": 1699,
+              "sellers": 1845
+            }
+          },
+          "locked_liquidity_pct": 0,
+          "source": "CoinGecko API"
+        }
+      ],
+      "mint_check": {
+        "ok": true,
+        "program": "spl-token",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "extensions": [],
+        "supply_ui": 88000000000
+      },
+      "holder_check": {
+        "ok": true,
+        "method": "largest-accounts",
+        "top1_pct": 4.2,
+        "top10_pct": 28.5,
+        "amm_share_pct": 12.0
+      },
+      "jupiter": {
+        "ok": true,
+        "price_usd": 2.21e-06,
+        "liquidity_usd": 5580000
+      },
+      "category_change_24h": 2.4,
+      "category_name": "Meme",
+      "trending": false
+    },
+    "expected": {
+      "total": 88.1,
+      "verdict": "Watch \u2014 constructive",
+      "confidence": 1.0,
+      "vetoes": 0,
+      "subscores": {
+        "Liquidity health": 97,
+        "Momentum quality": 74.4,
+        "Authority & supply safety": 85.0,
+        "Distribution breadth": 85.1,
+        "Market context & price integrity": 99.4
+      }
+    }
+  },
+  {
+    "name": "fresh-launch",
+    "dossier": {
+      "token": {
+        "price_usd": 2.47e-05,
+        "fdv_usd": 25000,
+        "market_cap_usd": null,
+        "total_reserve_usd": 17151,
+        "total_supply": 1000000000,
+        "source": "CoinGecko API"
+      },
+      "pools": [
+        {
+          "reserve_usd": 17151,
+          "base_price_usd": 2.47e-05,
+          "age_hours": 0.15,
+          "price_change": {
+            "h1": 41.1,
+            "h6": 41.1,
+            "h24": 41.1
+          },
+          "volume_usd": {
+            "h24": 40218
+          },
+          "transactions": {
+            "h24": {
+              "buys": 949,
+              "sells": 157,
+              "buyers": 899,
+              "sellers": 88
+            }
+          },
+          "locked_liquidity_pct": 0,
+          "source": "CoinGecko API"
+        }
+      ],
+      "mint_check": {
+        "ok": true,
+        "program": "token-2022",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ],
+        "supply_ui": 1000000000
+      },
+      "holder_check": {
+        "ok": false,
+        "method": "unavailable"
+      },
+      "jupiter": {
+        "ok": true,
+        "price_usd": 2.76e-05,
+        "liquidity_usd": 18420
+      },
+      "category_change_24h": null,
+      "category_name": "",
+      "trending": false
+    },
+    "expected": {
+      "total": 59.3,
+      "verdict": "Watch \u2014 mixed",
+      "confidence": 0.93,
+      "vetoes": 1,
+      "subscores": {
+        "Liquidity health": 55.2,
+        "Momentum quality": 55,
+        "Authority & supply safety": 85.0,
+        "Distribution breadth": 45.0,
+        "Market context & price integrity": 43.5
+      }
+    }
+  },
+  {
+    "name": "rug-setup",
+    "dossier": {
+      "token": {
+        "price_usd": 0.001,
+        "fdv_usd": 900000,
+        "market_cap_usd": null,
+        "total_reserve_usd": 9000,
+        "total_supply": 900000000,
+        "source": "CoinGecko API"
+      },
+      "pools": [
+        {
+          "reserve_usd": 9000,
+          "base_price_usd": 0.001,
+          "age_hours": 30,
+          "price_change": {
+            "h1": 1.0,
+            "h6": 2.0,
+            "h24": 5.0
+          },
+          "volume_usd": {
+            "h24": 4500.0
+          },
+          "transactions": {
+            "h24": {
+              "buys": 500,
+              "sells": 450,
+              "buyers": 300,
+              "sellers": 280
+            }
+          },
+          "locked_liquidity_pct": null,
+          "source": "CoinGecko API"
+        }
+      ],
+      "mint_check": {
+        "ok": true,
+        "program": "spl-token",
+        "mint_authority": "Auth1111111111111111111111111111111111111",
+        "freeze_authority": "Frz11111111111111111111111111111111111111",
+        "extensions": [],
+        "supply_ui": 900000000
+      },
+      "holder_check": {
+        "ok": true,
+        "method": "largest-accounts",
+        "top1_pct": 35.0,
+        "top10_pct": 70.0,
+        "amm_share_pct": 0.0
+      },
+      "jupiter": {
+        "ok": true,
+        "price_usd": 0.001,
+        "liquidity_usd": 9500
+      },
+      "category_change_24h": null,
+      "category_name": "",
+      "trending": false
+    },
+    "expected": {
+      "total": 50.1,
+      "verdict": "Avoid",
+      "confidence": 1.0,
+      "vetoes": 2,
+      "subscores": {
+        "Liquidity health": 51.4,
+        "Momentum quality": 73.5,
+        "Authority & supply safety": 20.0,
+        "Distribution breadth": 25.0,
+        "Market context & price integrity": 92
+      }
+    }
+  },
+  {
+    "name": "thin-liquidity",
+    "dossier": {
+      "token": {
+        "price_usd": 0.0005,
+        "fdv_usd": 50000,
+        "market_cap_usd": null,
+        "total_reserve_usd": 1500,
+        "total_supply": 100000000,
+        "source": "CoinGecko API"
+      },
+      "pools": [
+        {
+          "reserve_usd": 1500,
+          "base_price_usd": 0.0005,
+          "age_hours": 200,
+          "price_change": {
+            "h1": 1.0,
+            "h6": 2.0,
+            "h24": 5.0
+          },
+          "volume_usd": {
+            "h24": 750.0
+          },
+          "transactions": {
+            "h24": {
+              "buys": 500,
+              "sells": 450,
+              "buyers": 300,
+              "sellers": 280
+            }
+          },
+          "locked_liquidity_pct": null,
+          "source": "CoinGecko API"
+        }
+      ],
+      "mint_check": {
+        "ok": true,
+        "program": "spl-token",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "extensions": [],
+        "supply_ui": 100000000
+      },
+      "holder_check": {
+        "ok": false,
+        "method": "unavailable"
+      },
+      "jupiter": {
+        "ok": true,
+        "price_usd": 0.0005,
+        "liquidity_usd": 1600
+      },
+      "category_change_24h": null,
+      "category_name": "",
+      "trending": false
+    },
+    "expected": {
+      "total": 65.3,
+      "verdict": "Avoid",
+      "confidence": 0.93,
+      "vetoes": 1,
+      "subscores": {
+        "Liquidity health": 23.8,
+        "Momentum quality": 73.5,
+        "Authority & supply safety": 85.0,
+        "Distribution breadth": 60.0,
+        "Market context & price integrity": 96
+      }
+    }
+  },
+  {
+    "name": "whale-dominated",
+    "dossier": {
+      "token": {
+        "price_usd": 0.02,
+        "fdv_usd": 20000000,
+        "market_cap_usd": 18000000,
+        "total_reserve_usd": 220000,
+        "total_supply": 1000000000,
+        "source": "CoinGecko API"
+      },
+      "pools": [
+        {
+          "reserve_usd": 220000,
+          "base_price_usd": 0.02,
+          "age_hours": 900,
+          "price_change": {
+            "h1": 0.5,
+            "h6": 1.5,
+            "h24": 8.0
+          },
+          "volume_usd": {
+            "h24": 110000.0
+          },
+          "transactions": {
+            "h24": {
+              "buys": 500,
+              "sells": 450,
+              "buyers": 300,
+              "sellers": 280
+            }
+          },
+          "locked_liquidity_pct": 85,
+          "source": "CoinGecko API"
+        }
+      ],
+      "mint_check": {
+        "ok": true,
+        "program": "spl-token",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "extensions": [],
+        "supply_ui": 1000000000
+      },
+      "holder_check": {
+        "ok": true,
+        "method": "largest-accounts",
+        "top1_pct": 55.0,
+        "top10_pct": 80.0,
+        "amm_share_pct": 5.0
+      },
+      "jupiter": {
+        "ok": true,
+        "price_usd": 0.0201,
+        "liquidity_usd": 240000
+      },
+      "category_change_24h": 1.0,
+      "category_name": "AI",
+      "trending": true
+    },
+    "expected": {
+      "total": 78.6,
+      "verdict": "Caution",
+      "confidence": 1.0,
+      "vetoes": 1,
+      "subscores": {
+        "Liquidity health": 100.0,
+        "Momentum quality": 75.6,
+        "Authority & supply safety": 85.0,
+        "Distribution breadth": 15.0,
+        "Market context & price integrity": 100.0
+      }
+    }
+  },
+  {
+    "name": "parabolic",
+    "dossier": {
+      "token": {
+        "price_usd": 0.004,
+        "fdv_usd": 4000000,
+        "market_cap_usd": null,
+        "total_reserve_usd": 80000,
+        "total_supply": 1000000000,
+        "source": "CoinGecko API"
+      },
+      "pools": [
+        {
+          "reserve_usd": 80000,
+          "base_price_usd": 0.004,
+          "age_hours": 100,
+          "price_change": {
+            "h1": -12.0,
+            "h6": 60.0,
+            "h24": 450.0
+          },
+          "volume_usd": {
+            "h24": 900000
+          },
+          "transactions": {
+            "h24": {
+              "buys": 4000,
+              "sells": 900,
+              "buyers": 2500,
+              "sellers": 600
+            }
+          },
+          "locked_liquidity_pct": null,
+          "source": "CoinGecko API"
+        }
+      ],
+      "mint_check": {
+        "ok": true,
+        "program": "spl-token",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "extensions": [],
+        "supply_ui": 1000000000
+      },
+      "holder_check": {
+        "ok": true,
+        "method": "largest-accounts",
+        "top1_pct": 8.0,
+        "top10_pct": 40.0,
+        "amm_share_pct": 20.0
+      },
+      "jupiter": {
+        "ok": true,
+        "price_usd": 0.0041,
+        "liquidity_usd": 85000
+      },
+      "category_change_24h": -4.5,
+      "category_name": "Meme",
+      "trending": true
+    },
+    "expected": {
+      "total": 69.2,
+      "verdict": "Watch \u2014 mixed",
+      "confidence": 1.0,
+      "vetoes": 0,
+      "subscores": {
+        "Liquidity health": 71.6,
+        "Momentum quality": 33.9,
+        "Authority & supply safety": 85.0,
+        "Distribution breadth": 73.3,
+        "Market context & price integrity": 81.8
+      }
+    }
+  },
+  {
+    "name": "jupiter-missing",
+    "dossier": {
+      "token": {
+        "price_usd": 0.1,
+        "fdv_usd": 10000000,
+        "market_cap_usd": 9000000,
+        "total_reserve_usd": 120000,
+        "total_supply": 100000000,
+        "source": "CoinGecko API"
+      },
+      "pools": [
+        {
+          "reserve_usd": 120000,
+          "base_price_usd": 0.1,
+          "age_hours": 400,
+          "price_change": {
+            "h1": 1.0,
+            "h6": 2.0,
+            "h24": 5.0
+          },
+          "volume_usd": {
+            "h24": 60000.0
+          },
+          "transactions": {
+            "h24": {
+              "buys": 500,
+              "sells": 450,
+              "buyers": 300,
+              "sellers": 280
+            }
+          },
+          "locked_liquidity_pct": 60,
+          "source": "CoinGecko API"
+        }
+      ],
+      "mint_check": {
+        "ok": true,
+        "program": "spl-token",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "extensions": [],
+        "supply_ui": 100000000
+      },
+      "holder_check": {
+        "ok": true,
+        "method": "largest-accounts",
+        "top1_pct": 6.0,
+        "top10_pct": 25.0,
+        "amm_share_pct": 15.0
+      },
+      "jupiter": {
+        "ok": false
+      },
+      "category_change_24h": null,
+      "category_name": "",
+      "trending": false
+    },
+    "expected": {
+      "total": 78.1,
+      "verdict": "Watch \u2014 constructive",
+      "confidence": 1.0,
+      "vetoes": 0,
+      "subscores": {
+        "Liquidity health": 89.2,
+        "Momentum quality": 73.5,
+        "Authority & supply safety": 85.0,
+        "Distribution breadth": 88.3,
+        "Market context & price integrity": 44.0
+      }
+    }
+  },
+  {
+    "name": "no-data",
+    "dossier": {
+      "token": {
+        "price_usd": null,
+        "fdv_usd": null,
+        "market_cap_usd": null,
+        "total_reserve_usd": null,
+        "total_supply": null,
+        "source": "CoinGecko API"
+      },
+      "pools": [],
+      "mint_check": {
+        "ok": false
+      },
+      "holder_check": {
+        "ok": false,
+        "method": "unavailable"
+      },
+      "jupiter": null,
+      "category_change_24h": null,
+      "category_name": "",
+      "trending": false
+    },
+    "expected": {
+      "total": null,
+      "verdict": "Insufficient data",
+      "confidence": 0.0,
+      "vetoes": 0,
+      "subscores": {
+        "Liquidity health": null,
+        "Momentum quality": null,
+        "Authority & supply safety": null,
+        "Distribution breadth": null,
+        "Market context & price integrity": null
+      }
+    }
+  }
+]
