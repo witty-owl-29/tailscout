@@ -254,8 +254,9 @@ async function fetchJupiter(mint) {
 }
 
 async function fetchContext(mint, coinId, cgKey) {
-  // Best-effort CoinGecko coin record -> category momentum + trending flag.
-  const out = { category_change_24h: null, category_name: "", trending: false };
+  // Best-effort CoinGecko coin record -> category momentum, same-category
+  // comparables, and trending flag.
+  const out = { category_change_24h: null, category_name: "", trending: false, comparables: [] };
   const base = cgKey ? CG_PRO : CG_DEMO;
   const headers = cgKey ? { "x-cg-pro-api-key": cgKey } : {};
   try {
@@ -266,6 +267,8 @@ async function fetchContext(mint, coinId, cgKey) {
       coin = await getJson(`${base}/coins/solana/contract/${mint}`, headers);
     }
     const cats = (coin.categories || []).filter(Boolean);
+    // Prefer a Solana-flavored category for comparables.
+    cats.sort((a, b) => (a.toLowerCase().includes("solana") ? 0 : 1) - (b.toLowerCase().includes("solana") ? 0 : 1));
     if (cats.length) {
       const rows = await getJson(`${base}/coins/categories`, headers);
       const byName = Object.fromEntries((rows || []).map((c) => [c.name, c]));
@@ -273,6 +276,20 @@ async function fetchContext(mint, coinId, cgKey) {
         if (byName[name]) {
           out.category_change_24h = fnum(byName[name].market_cap_change_24h);
           out.category_name = name;
+          const catId = byName[name].id;
+          if (catId) {
+            try {
+              const markets = await getJson(
+                `${base}/coins/markets?vs_currency=usd&category=${encodeURIComponent(catId)}&order=market_cap_desc&per_page=10&price_change_percentage=24h`,
+                headers);
+              const selfId = coin.id || coinId;
+              out.comparables = (markets || [])
+                .filter((m) => m.id !== selfId && m.market_cap)
+                .slice(0, 5)
+                .map((m) => ({ id: m.id, symbol: (m.symbol || "").toUpperCase(), name: m.name || "",
+                  market_cap: fnum(m.market_cap), price_change_24h: fnum(m.price_change_percentage_24h_in_currency) }));
+            } catch (e) { /* comparables stay empty */ }
+          }
           break;
         }
       }
@@ -516,6 +533,19 @@ function scoreContext(d) {
     score += 4;
     s.reasons.push(R("Trending", "in CoinGecko trending searches", "CoinGecko API"));
   }
+  if (d.comparables && d.comparables.length) {
+    haveSignal = true;
+    const top = d.comparables.slice(0, 3);
+    s.reasons.push(R("Same-category comparables",
+      top.map((c) => `${c.symbol} ${fmtPct(c.price_change_24h)}`).join(" · ") + " (24h)",
+      `CoinGecko API categories (${d.category_name})`));
+    const changes = d.comparables.map((c) => c.price_change_24h).filter((v) => v !== null && v !== undefined).sort((a, b) => a - b);
+    const tokenChg = d.main_pool ? d.main_pool.price_change.h24 : null;
+    if (changes.length && tokenChg !== null && tokenChg !== undefined) {
+      const median = changes[Math.floor(changes.length / 2)];
+      s.reasons.push(R("Relative strength", `${fmtPct(tokenChg)} vs category median ${fmtPct(median)} (24h)`, "CoinGecko API categories"));
+    }
+  }
   const age = d.pool_age_hours;
   if (age !== null && age !== undefined) {
     haveSignal = true;
@@ -603,6 +633,7 @@ async function liveCheck(query, cgKey) {
     total_reserve_usd: token.total_reserve_usd || (poolReserveSum || null),
     pool_age_hours: mainPool ? mainPool.age_hours : null,
     category_change_24h: ctx.category_change_24h, category_name: ctx.category_name, trending: ctx.trending,
+    comparables: ctx.comparables,
   };
   const r = scoreDossier(d);
   return {
@@ -616,6 +647,7 @@ async function liveCheck(query, cgKey) {
       score: s.score === null ? null : Math.round(s.score * 10) / 10, partial: s.partial,
       reasons: s.reasons, flags: s.flags })),
     vetoes: r.vetoes, flags: r.flags, notes,
+    comparables: ctx.comparables,
     mint_check: { ok: mintCheck.ok, error: mintCheck.error || "", program: mintCheck.program,
       mint_authority: mintCheck.mint_authority,
       freeze_authority: mintCheck.freeze_authority, decimals: mintCheck.decimals,
