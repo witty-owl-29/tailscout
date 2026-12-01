@@ -144,12 +144,18 @@ def assemble_dossier(
             if cats is None:
                 cats, _ = cg.categories()
             by_name = {c.get("name", ""): c for c in cats if isinstance(c, dict)}
-            # Prefer a Solana-flavored category for comparables when the
-            # coin sits in several ecosystems.
-            ordered = sorted(
-                d.categories,
-                key=lambda n: (0 if "solana" in n.lower() else 1),
-            )
+            # Prefer a specific Solana category (e.g. "Solana Meme") over
+            # the generic "Solana Ecosystem" bucket, then any Solana
+            # category, then the coin's first category.
+            def _cat_rank(n: str) -> int:
+                low = n.lower()
+                if "solana" in low and low != "solana ecosystem":
+                    return 0
+                if "solana" in low:
+                    return 1
+                return 2
+
+            ordered = sorted(d.categories, key=_cat_rank)
             for name in ordered:
                 row = by_name.get(name)
                 if row is not None:
